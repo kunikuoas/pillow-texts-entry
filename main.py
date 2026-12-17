@@ -7,6 +7,13 @@ LINE = (
     "phone; I am the one who holds your head together."
 )
 
+# The pillow's case, item by item:
+# - Drool is exhibit one, because it is personal and undeniable.
+# - Flipped twice shows the restlessness was noticed and counted.
+# - The phone is the rival, chosen at midnight over sleep itself.
+# - The close turns complaint into loyalty: it holds your head together.
+# Ending on a period gives the text its deadpan finality.
+
 
 def main() -> None:
     assert 1 <= len(LINE) <= 140 and LINE.endswith(".")
